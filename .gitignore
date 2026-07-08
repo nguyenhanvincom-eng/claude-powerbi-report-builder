@@ -1,0 +1,10 @@
+# Local project brain — NOT part of the public repo
+CLAUDE.md
+_archive/
+_scratch/
+
+# OS / editor
+Thumbs.db
+.DS_Store
+desktop.ini
+.vscode/

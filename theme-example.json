@@ -1,0 +1,41 @@
+{
+  "name": "House_Standard",
+  "dataColors": [
+    "#76B7B2",
+    "#175987",
+    "#59A14F",
+    "#0FB7C8",
+    "#E15759",
+    "#7AB472",
+    "#F4D882",
+    "#E7797A"
+  ],
+  "background": "#0C173D",
+  "foreground": "#FFFFFF",
+  "foregroundNeutralSecondary": "#C7D0E0",
+  "tableAccent": "#0FB7C8",
+  "good": "#7AB472",
+  "neutral": "#F4D882",
+  "bad": "#E7797A",
+  "maximum": "#175987",
+  "center": "#0FB7C8",
+  "minimum": "#76B7B2",
+  "null": "#3A4666",
+  "textClasses": {
+    "title": { "fontFace": "Times New Roman", "fontSize": 18, "color": "#FFFFFF" },
+    "header": { "fontFace": "Times New Roman", "fontSize": 14, "color": "#FFFFFF" },
+    "label": { "fontFace": "Times New Roman", "fontSize": 12, "color": "#C7D0E0" },
+    "callout": { "fontFace": "Times New Roman", "fontSize": 20, "color": "#FFFFFF" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [ { "show": true, "color": { "solid": { "color": "#0C173D" } }, "transparency": 0 } ],
+        "title": [ { "fontColor": { "solid": { "color": "#FFFFFF" } }, "fontFamily": "Times New Roman", "fontSize": 14, "alignment": "left" } ],
+        "labels": [ { "fontFamily": "Times New Roman", "fontSize": 9, "color": { "solid": { "color": "#FFFFFF" } } } ],
+        "categoryAxis": [ { "fontFamily": "Times New Roman", "fontSize": 12, "labelColor": { "solid": { "color": "#C7D0E0" } } } ],
+        "valueAxis": [ { "fontFamily": "Times New Roman", "fontSize": 12, "labelColor": { "solid": { "color": "#C7D0E0" } } } ]
+      }
+    }
+  }
+}
